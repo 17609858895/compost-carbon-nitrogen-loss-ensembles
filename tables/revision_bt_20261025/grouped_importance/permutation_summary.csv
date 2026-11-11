@@ -1,0 +1,77 @@
+endpoint,grouping,group,mean,std
+TC,Association clusters (>=0.5),Period (d),0.275043631530855,0.0686165929303479
+TC,Association clusters (>=0.5),Compost volume (m3) + Composting Method + M1_is Enclosed + Material_2,0.1745368835827507,0.026651802545984253
+TC,Association clusters (>=0.5),Additive_1 + Application Rate (%DW) + Turning times,0.12566848159934593,0.0075930735320036856
+TC,Association clusters (>=0.5),Initial C/N (%) + Material_Main,0.1036339117457836,0.010747154881447802
+TC,Association clusters (>=0.5),V4_Ventilation Day + V5_Ventilation rate (L/min/kg iniDW),0.0893892861312289,0.033225514868787505
+TC,Association clusters (>=0.5),Initial Moisture Content (%),0.04398174993465675,0.034485532028307196
+TC,Association clusters (>=0.5),V1_Ventilation Type + V2_Ventilation Interval (min) + V3_Ventilation Duration (min),0.03535685120686839,0.020890091534354036
+TC,Association clusters (>=0.5),Additive_2 + Additive_3,0.008013223457173306,0.017003995359528495
+TC,Association clusters (>=0.5),Material_3,0.00511213921186641,0.011735802567859254
+TC,Association clusters (>=0.5),Additive_4,1.1102230246251566e-18,2.4825341532472734e-18
+TC,Knowledge-based,Duration,0.28201140697532584,0.054605432487393475
+TC,Knowledge-based,Aeration regime,0.13589134746441922,0.022433650456982663
+TC,Knowledge-based,Feedstock codes,0.11442784513885829,0.03795606665987694
+TC,Knowledge-based,Scale and reactor,0.10530322282253399,0.03427780501165416
+TC,Knowledge-based,Additives and rate,0.09732490020337328,0.0325338688630918
+TC,Knowledge-based,Initial C/N and moisture,0.09575604998119795,0.04000506429259629
+TC,Knowledge-based,Turning variable,0.03335974700767569,0.0038681825748264637
+TC,Single predictor,Period (d),0.26393140285695876,0.07318351452989744
+TC,Single predictor,Compost volume (m3),0.08395932267384712,0.037765953007425905
+TC,Single predictor,V4_Ventilation Day,0.06504796619687557,0.023364392039529152
+TC,Single predictor,Initial C/N (%),0.06410001133748053,0.025823547859927725
+TC,Single predictor,Material_2,0.06093122259864876,0.015625469201828807
+TC,Single predictor,Initial Moisture Content (%),0.04582771597491712,0.04080394500510536
+TC,Single predictor,Material_Main,0.042813036595339894,0.018109185530017738
+TC,Single predictor,Additive_1,0.03947697209601192,0.01319547136380274
+TC,Single predictor,Turning times,0.0346292893335327,0.0032907166208032334
+TC,Single predictor,V5_Ventilation rate (L/min/kg iniDW),0.02121413522225549,0.012197273792125766
+TC,Single predictor,Application Rate (%DW),0.01766747884350373,0.021106693222491528
+TC,Single predictor,V2_Ventilation Interval (min),0.014181022921651193,0.015462833201569716
+TC,Single predictor,Composting Method,0.013600674204856684,0.014239440153441946
+TC,Single predictor,V1_Ventilation Type,0.007340410118562823,0.00788820734194847
+TC,Single predictor,M1_is Enclosed,0.006338075559633274,0.006254979425470781
+TC,Single predictor,Material_3,0.005687039349745238,0.011065887461525696
+TC,Single predictor,V3_Ventilation Duration (min),0.005277500940672346,0.0026467701047020393
+TC,Single predictor,Additive_3,0.0031010433983699607,0.0068719727483206195
+TC,Single predictor,Additive_2,0.0028283548563995467,0.00629747906715259
+TC,Single predictor,Additive_4,4.440892098500626e-18,9.930136612989094e-18
+TN,Association clusters (>=0.5),Material_Main,0.25860956618432424,0.03667784275872187
+TN,Association clusters (>=0.5),Additive_1 + Period (d) + Turning times,0.17770497811483257,0.04522780615556899
+TN,Association clusters (>=0.5),V4_Ventilation Day + V5_Ventilation rate (L/min/kg iniDW),0.09582851347311741,0.025007571333373807
+TN,Association clusters (>=0.5),Composting Method + M1_is Enclosed + V1_Ventilation Type,0.07235193981826904,0.006411757404969347
+TN,Association clusters (>=0.5),Initial Moisture Content (%),0.06214129556175899,0.025373381336865616
+TN,Association clusters (>=0.5),Initial C/N (%),0.043202728551048564,0.008997786808550496
+TN,Association clusters (>=0.5),V2_Ventilation Interval (min) + V3_Ventilation Duration (min),0.038079398624635344,0.020376939321990587
+TN,Association clusters (>=0.5),Application Rate (%DW),0.027519131813637986,0.014581539603843162
+TN,Association clusters (>=0.5),Compost volume (m3),0.02540826847274283,0.01026100173628576
+TN,Association clusters (>=0.5),Material_2,0.024152260105887856,0.005750194158086627
+TN,Association clusters (>=0.5),Additive_2 + Additive_3 + Additive_4,0.020920614938819308,0.009461528075510917
+TN,Association clusters (>=0.5),Material_3,0.007845840749939909,0.01092265171906665
+TN,Knowledge-based,Feedstock codes,0.2902174230849221,0.0261689873967542
+TN,Knowledge-based,Aeration regime,0.16128793407742084,0.040907662328864045
+TN,Knowledge-based,Additives and rate,0.1394024232830058,0.023796687913448564
+TN,Knowledge-based,Initial C/N and moisture,0.10014761895735616,0.020696730096640505
+TN,Knowledge-based,Duration,0.08648732381753146,0.028396480495461493
+TN,Knowledge-based,Scale and reactor,0.07771025635814759,0.012620256557351541
+TN,Knowledge-based,Turning variable,0.03355011795263705,0.006380285098556651
+TN,Single predictor,Material_Main,0.2677526393910428,0.034691253416815324
+TN,Single predictor,Period (d),0.08951867187877596,0.028998989927876768
+TN,Single predictor,V5_Ventilation rate (L/min/kg iniDW),0.07190819777578333,0.019480801715719923
+TN,Single predictor,Additive_1,0.05886500287789072,0.018923195162703226
+TN,Single predictor,Initial Moisture Content (%),0.05372846751904579,0.02726353756884517
+TN,Single predictor,Composting Method,0.048312915900655,0.008318106255101576
+TN,Single predictor,Initial C/N (%),0.041018392150005356,0.006170904019230209
+TN,Single predictor,Turning times,0.03439633553491256,0.006524917854331995
+TN,Single predictor,V3_Ventilation Duration (min),0.0336389186913475,0.01967429221733239
+TN,Single predictor,Application Rate (%DW),0.027167635838678362,0.017769288229898986
+TN,Single predictor,Compost volume (m3),0.024695409701573332,0.012013627783433801
+TN,Single predictor,Material_2,0.023314841556917393,0.008067867537237552
+TN,Single predictor,Additive_2,0.02051064632516657,0.010823369063451568
+TN,Single predictor,V1_Ventilation Type,0.017639635645940226,0.009875654226831995
+TN,Single predictor,V4_Ventilation Day,0.012776948351285983,0.004013867134711659
+TN,Single predictor,Material_3,0.007011006160294793,0.009453748022871999
+TN,Single predictor,M1_is Enclosed,0.00646884213997858,0.004032488410509012
+TN,Single predictor,V2_Ventilation Interval (min),0.0033602049312290417,0.002840868716821134
+TN,Single predictor,Additive_3,0.0005125201301067072,0.00035025703963853337
+TN,Single predictor,Additive_4,2.4141017284567967e-05,5.398095569426033e-05

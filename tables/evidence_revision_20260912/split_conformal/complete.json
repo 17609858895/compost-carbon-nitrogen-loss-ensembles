@@ -1,0 +1,7 @@
+{
+  "calibration_fraction_of_outer_training_configurations": 0.2,
+  "calibration_score": "maximum absolute residual within each endpoint configuration",
+  "calibration_order_statistic": "ceil((m+1)*level)",
+  "all_fitting_stages_exclude_calibration_and_test": true,
+  "coverage_target": "all endpoint observations in a new exchangeable configuration; no study-level guarantee"
+}

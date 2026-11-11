@@ -1,0 +1,84 @@
+{
+  "seed": 20260809,
+  "n_splits": 5,
+  "profile_definition": "exact tuple of the 20 predictors shared by all endpoint tables",
+  "observation_definition": "endpoint plus all predictors available in that endpoint table",
+  "common_features": [
+    "Additive_1",
+    "Additive_2",
+    "Additive_3",
+    "Additive_4",
+    "Application Rate (%DW)",
+    "Compost volume (m3)",
+    "Composting Method",
+    "Initial C/N (%)",
+    "Initial Moisture Content (%)",
+    "M1_is Enclosed",
+    "Material_2",
+    "Material_3",
+    "Material_Main",
+    "Period (d)",
+    "Turning times",
+    "V1_Ventilation Type",
+    "V2_Ventilation Interval (min)",
+    "V3_Ventilation Duration (min)",
+    "V4_Ventilation Day",
+    "V5_Ventilation rate (L/min/kg iniDW)"
+  ],
+  "union_features": [
+    "Additive_1",
+    "Additive_2",
+    "Additive_3",
+    "Additive_4",
+    "Application Rate (%DW)",
+    "Compost volume (m3)",
+    "Composting Method",
+    "Initial C/N (%)",
+    "Initial GI (%)",
+    "Initial Moisture Content (%)",
+    "Initial TC (%)",
+    "Initial TN (%)",
+    "Initial pH",
+    "M1_is Enclosed",
+    "Material_2",
+    "Material_3",
+    "Material_Main",
+    "Period (d)",
+    "Turning times",
+    "V1_Ventilation Type",
+    "V2_Ventilation Interval (min)",
+    "V3_Ventilation Duration (min)",
+    "V4_Ventilation Day",
+    "V5_Ventilation rate (L/min/kg iniDW)"
+  ],
+  "raw_files": {
+    "CH4": {
+      "path": "data/raw/__16/data_for_CH4-C loss (%).csv",
+      "sha256": "c7493100479cf34ed19665b35d989c6e1fb84d941ea4cea5587886618c382cd7"
+    },
+    "CO2": {
+      "path": "data/raw/__16/data_for_CO2-C loss (%).csv",
+      "sha256": "d2b17342cde087f8686fb3ad608ffa420f97e00074e3f9e4c9771dec8fd76872"
+    },
+    "N2O": {
+      "path": "data/raw/__16/data_for_N2O-N loss (%).csv",
+      "sha256": "a6b96724a9cfcd8c53d5dfd3adc7bff1bff5213a5aa52fc8f2aaabfa81c69647"
+    },
+    "NH3": {
+      "path": "data/raw/__16/data_for_NH3-N loss (%).csv",
+      "sha256": "c49d67caf035427d7eeda71b837a36fefe88ad5393ba34b7c72eef204dde3bcb"
+    },
+    "TC": {
+      "path": "data/raw/__16/data_for_TC loss (%).csv",
+      "sha256": "4244cf2a91f6bc9be5f7723f24211cf487eaff8af17ca85c389448d1af8b1792"
+    },
+    "TN": {
+      "path": "data/raw/__16/data_for_TN loss (%).csv",
+      "sha256": "9ba891b103202e159ca6f7856674e4f33f48c7747064a8d26e152a4e147308bd"
+    },
+    "GI": {
+      "path": "data/raw/__18/data_for_Final GI (%).csv",
+      "sha256": "6a585e9026b53d8a6951e5fad79680f4f19864d773ff964e74dfc3ddd0b771dd"
+    }
+  }
+}

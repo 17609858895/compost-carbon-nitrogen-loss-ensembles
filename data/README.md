@@ -1,0 +1,3 @@
+# Data
+
+`raw/` holds the seven endpoint tables of the public data release of Zhang et al. (2026), Nature Food 7, 601-612 (https://github.com/junyuyang7/Composting_strategy_optimization, commit `ec998a09db7301fe9ad3781ff3a222ae0354711b`), unchanged and redistributed under the MIT licence in `UPSTREAM_LICENSE`. `processed/` holds the model observations (source records that share all available predictors within one endpoint are merged to their median outcome) and the assignment of process configurations to the five folds of the reference split; both are written by `scripts/audit_and_screen_features.py`.

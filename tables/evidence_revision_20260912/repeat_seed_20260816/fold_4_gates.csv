@@ -1,0 +1,5 @@
+outer_fold,endpoint,calibrator,gate,meta_train_base_rmse,meta_train_gated_rmse,selected_residual_model
+4,TC,Independent,0.0,10.885237215063809,10.885237215063809,Huber
+4,TC,TaskGraph,0.842747812575139,10.885237215063809,10.568440753332645,XGB-shallow
+4,TN,Independent,0.4777459224129958,9.410556553314704,9.386065090174831,Huber
+4,TN,TaskGraph,0.552497119731491,9.386065090174831,9.307744928260327,XGB-shallow

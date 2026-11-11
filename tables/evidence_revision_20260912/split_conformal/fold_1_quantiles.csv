@@ -1,0 +1,9 @@
+outer_fold,endpoint,model,level,calibration_configurations,order_statistic,half_width_pp,proper_train_observations
+1,TC,Expert ensemble,0.8,44,36,11.958710829209975,177
+1,TC,Expert ensemble,0.95,44,43,23.642199093201192,177
+1,TC,CompostGATE,0.8,44,36,11.958710829209975,177
+1,TC,CompostGATE,0.95,44,43,23.642199093201192,177
+1,TN,Expert ensemble,0.8,83,68,14.402895432795813,317
+1,TN,Expert ensemble,0.95,83,80,19.150395027069266,317
+1,TN,CompostGATE,0.8,83,68,15.67530252317961,317
+1,TN,CompostGATE,0.95,83,80,19.129746001632633,317

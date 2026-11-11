@@ -1,0 +1,16 @@
+{
+  "retained_reports": {
+    "TC": 280,
+    "TN": 508
+  },
+  "bootstrap_resamples": 5000,
+  "point_predictions_unchanged": true,
+  "pareto_candidates": 5,
+  "pareto_ids": [
+    70,
+    71,
+    144,
+    157,
+    633
+  ]
+}

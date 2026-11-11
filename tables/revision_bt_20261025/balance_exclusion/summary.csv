@@ -1,0 +1,13 @@
+analysis,endpoint,model,r2_mean,r2_sd,rmse_mean,n,seeds
+"All observations, original fit",TC,CompostGATE,0.7455920662375697,0.020969746922313966,8.724005176839736,280,10
+"All observations, original fit",TC,Six-expert equal average,0.7515948157500081,0.016544441759446582,8.622782207071621,280,10
+"All observations, original fit",TN,CompostGATE,0.700728738839443,0.013050538444981743,9.017570355177702,508,10
+"All observations, original fit",TN,Six-expert equal average,0.693981590121421,0.01169745952660004,9.119101835761608,508,10
+"Excluding six configurations, original fit",TC,CompostGATE,0.7466606650898752,0.021257181848616788,8.624499378561882,274,10
+"Excluding six configurations, original fit",TC,Six-expert equal average,0.7524837397155959,0.017452605202703534,8.526794493195649,274,10
+"Excluding six configurations, original fit",TN,CompostGATE,0.6988695420736245,0.01322138964632505,9.002734974269663,502,10
+"Excluding six configurations, original fit",TN,Six-expert equal average,0.693167126260355,0.01177047874036957,9.088039735892226,502,10
+"Excluding six configurations, refitted",TC,CompostGATE,0.7454212997253024,0.014584878817109865,8.649124900556455,274,10
+"Excluding six configurations, refitted",TC,Six-expert equal average,0.7468029643690173,0.017438568373352427,8.624252426021071,274,10
+"Excluding six configurations, refitted",TN,CompostGATE,0.687139620234921,0.01865539203495701,9.17473484932475,502,10
+"Excluding six configurations, refitted",TN,Six-expert equal average,0.6840112363458639,0.013429279729415126,9.222279922190982,502,10

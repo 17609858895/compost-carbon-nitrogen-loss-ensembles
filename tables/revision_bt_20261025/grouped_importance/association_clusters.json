@@ -1,0 +1,28 @@
+{
+  "TC": [
+    "Additive_1 + Application Rate (%DW) + Turning times",
+    "Additive_2 + Additive_3",
+    "Additive_4",
+    "Compost volume (m3) + Composting Method + M1_is Enclosed + Material_2",
+    "Initial C/N (%) + Material_Main",
+    "Initial Moisture Content (%)",
+    "Material_3",
+    "Period (d)",
+    "V1_Ventilation Type + V2_Ventilation Interval (min) + V3_Ventilation Duration (min)",
+    "V4_Ventilation Day + V5_Ventilation rate (L/min/kg iniDW)"
+  ],
+  "TN": [
+    "Additive_1 + Period (d) + Turning times",
+    "Additive_2 + Additive_3 + Additive_4",
+    "Application Rate (%DW)",
+    "Compost volume (m3)",
+    "Composting Method + M1_is Enclosed + V1_Ventilation Type",
+    "Initial C/N (%)",
+    "Initial Moisture Content (%)",
+    "Material_2",
+    "Material_3",
+    "Material_Main",
+    "V2_Ventilation Interval (min) + V3_Ventilation Duration (min)",
+    "V4_Ventilation Day + V5_Ventilation rate (L/min/kg iniDW)"
+  ]
+}

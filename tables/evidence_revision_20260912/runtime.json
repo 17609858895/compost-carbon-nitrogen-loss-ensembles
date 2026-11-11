@@ -1,0 +1,11 @@
+{
+  "numpy": "1.26.4",
+  "pandas": "2.2.2",
+  "sklearn": "1.5.1",
+  "scipy": "1.13.1",
+  "xgboost": "3.2.0",
+  "lightgbm": "4.6.0",
+  "python": "3.12.3",
+  "implementation_sha256": "08bf78a878544399894a9329705522b3cf623723a0de0881985a56d9c71930bd",
+  "runner_sha256": "eb67e3ea19e375da705da9c1d1c7aa7a4b67394c254a0697119b00c54526b842"
+}

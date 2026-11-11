@@ -1,0 +1,33 @@
+{
+  "model_name": "CompostGATE",
+  "model_expansion": "gated adaptive task-relational ensemble",
+  "primary_endpoints": [
+    "TC",
+    "TN"
+  ],
+  "auxiliary_endpoints": [
+    "CH4",
+    "CO2",
+    "N2O",
+    "NH3",
+    "GI"
+  ],
+  "outer_splits": 5,
+  "inner_splits": 3,
+  "meta_splits": 3,
+  "seed": 20260809,
+  "candidate_experts": [
+    "XGBoost-common",
+    "XGBoost-heterogeneous",
+    "LightGBM-common",
+    "LightGBM-heterogeneous",
+    "ExtraTrees-common",
+    "ExtraTrees-heterogeneous"
+  ],
+  "task_graph": "pairwise training-only correlation of standardized cross-fitted expert residuals",
+  "edge_minimum_overlap": 15,
+  "edge_shrinkage": 20.0,
+  "negative_transfer_control": "cross-fitted analytic gate in [0,1] with minimum relative RMSE gain",
+  "collision_control": "Huber residual model weighted by replicate support and inverse target IQR",
+  "runtime_s": 270.7232117000094
+}

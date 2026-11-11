@@ -1,0 +1,9 @@
+outer_fold,model,setting,inner_score
+3,Masked shared MLP,"{""epochs"": 150, ""decay"": 0.001}",0.7377845115604856
+3,Masked shared MLP,"{""epochs"": 150, ""decay"": 0.01}",0.5550618879767284
+3,Masked shared MLP,"{""epochs"": 400, ""decay"": 0.001}",1.2219582288621589
+3,Masked shared MLP,"{""epochs"": 400, ""decay"": 0.01}",0.5569856085912238
+3,Masked low-rank linear MTL,"{""epochs"": 400, ""decay"": 0.001, ""rank"": 2}",0.9976952855233575
+3,Masked low-rank linear MTL,"{""epochs"": 400, ""decay"": 0.01, ""rank"": 2}",0.844874262081694
+3,Masked low-rank linear MTL,"{""epochs"": 400, ""decay"": 0.001, ""rank"": 4}",1.1530072117959784
+3,Masked low-rank linear MTL,"{""epochs"": 400, ""decay"": 0.01, ""rank"": 4}",0.8529461581652796

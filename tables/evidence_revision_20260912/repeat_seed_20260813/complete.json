@@ -1,0 +1,6 @@
+{
+  "seed": 20260813,
+  "seconds_this_invocation": 234.13834950000455,
+  "outer_folds": 5,
+  "partition_and_fit_seed_varied": true
+}

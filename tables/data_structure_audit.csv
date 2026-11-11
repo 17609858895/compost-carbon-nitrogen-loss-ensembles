@@ -1,0 +1,8 @@
+endpoint,raw_rows,unique_full_observations,common_profiles,endpoint_predictors,extra_predictors,replicated_observations,conflicting_observations
+CH4,198,197,193,22,Initial pH | Initial TN (%),1,1
+CO2,122,118,116,23,Initial TN (%) | Initial pH | Initial TC (%),4,4
+N2O,266,264,258,22,Initial TN (%) | Initial pH,2,2
+NH3,422,413,411,22,Initial TN (%) | Initial pH,8,8
+TC,283,280,280,20,,3,3
+TN,513,508,506,22,Initial pH | Initial TN (%),4,4
+GI,339,334,326,22,Initial pH | Initial GI (%),4,4

@@ -1,0 +1,65 @@
+{
+  "observations": 2114,
+  "configurations": 1251,
+  "endpoint_count_distribution": {
+    "1": 972,
+    "2": 66,
+    "3": 86,
+    "4": 29,
+    "5": 12,
+    "6": 50,
+    "7": 36
+  },
+  "single_endpoint_percent": 77.6978417266187,
+  "complete_configurations": 36,
+  "raw_target_columns": {
+    "CH4": "CH4-C loss (%)",
+    "CO2": "CO2-C loss (%)",
+    "N2O": "N2O-N loss (%)",
+    "NH3": "NH3-N loss (%)",
+    "TC": "TC loss (%)",
+    "TN": "TN loss (%)",
+    "GI": "Final GI (%)"
+  },
+  "raw_sha256": {
+    "CH4": "c7493100479cf34ed19665b35d989c6e1fb84d941ea4cea5587886618c382cd7",
+    "CO2": "d2b17342cde087f8686fb3ad608ffa420f97e00074e3f9e4c9771dec8fd76872",
+    "N2O": "a6b96724a9cfcd8c53d5dfd3adc7bff1bff5213a5aa52fc8f2aaabfa81c69647",
+    "NH3": "c49d67caf035427d7eeda71b837a36fefe88ad5393ba34b7c72eef204dde3bcb",
+    "TC": "4244cf2a91f6bc9be5f7723f24211cf487eaff8af17ca85c389448d1af8b1792",
+    "TN": "9ba891b103202e159ca6f7856674e4f33f48c7747064a8d26e152a4e147308bd",
+    "GI": "6a585e9026b53d8a6951e5fad79680f4f19864d773ff964e74dfc3ddd0b771dd"
+  },
+  "mass_balance": [
+    {
+      "element": "carbon",
+      "n_configurations": 65,
+      "median_excess_pp": -8.100000000000001,
+      "maximum_excess_pp": 0.5372400000000006,
+      "violations_gt_0_pp": 1,
+      "violations_gt_0.5_pp": 1,
+      "violations_gt_1_pp": 0,
+      "violations_gt_5_pp": 0
+    },
+    {
+      "element": "nitrogen",
+      "n_configurations": 109,
+      "median_excess_pp": -4.699999999999999,
+      "maximum_excess_pp": 7.200000000000001,
+      "violations_gt_0_pp": 5,
+      "violations_gt_0.5_pp": 5,
+      "violations_gt_1_pp": 3,
+      "violations_gt_5_pp": 1
+    }
+  ],
+  "balance_interpretation": "Necessary consistency check conditional on common initial-element denominators and measurement periods; neither violations nor passes uniquely identify study linkage.",
+  "tc_independent_gates": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "scale_screen_seed_rule": "20260809 + fold",
+  "main_xgb_seed_rule": "20260809 + 1000 * fold + 900"
+}

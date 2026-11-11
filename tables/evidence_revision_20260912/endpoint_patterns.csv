@@ -1,0 +1,34 @@
+endpoints,configurations,endpoint_count
+TN,272,1
+NH3,218,1
+GI,176,1
+TC,128,1
+N2O,87,1
+CH4,54,1
+CO2,37,1
+CH4 + CO2 + GI + N2O + NH3 + TC + TN,36,7
+CH4 + GI + N2O + NH3 + TC + TN,29,6
+GI + TC + TN,22,3
+CH4 + CO2 + N2O + NH3 + TC + TN,18,6
+GI + TN,17,2
+GI + NH3 + TN,17,3
+NH3 + TN,16,2
+CH4 + N2O,16,2
+NH3 + TC + TN,12,3
+GI + N2O + NH3 + TN,12,4
+CH4 + N2O + TN,10,3
+TC + TN,10,2
+N2O + NH3 + TN,10,3
+CH4 + CO2 + N2O + TC + TN,8,5
+CH4 + CO2 + N2O + NH3,7,4
+CH4 + NH3 + TC + TN,6,4
+CH4 + N2O + NH3,6,3
+GI + NH3 + TC + TN,4,4
+GI + N2O + NH3 + TC + TN,4,5
+GI + N2O + NH3,4,3
+CO2 + N2O + NH3,4,3
+N2O + NH3,4,2
+CH4 + CO2 + GI + N2O + TC + TN,3,6
+CO2 + NH3,2,2
+CO2 + GI + NH3,1,3
+GI + NH3,1,2

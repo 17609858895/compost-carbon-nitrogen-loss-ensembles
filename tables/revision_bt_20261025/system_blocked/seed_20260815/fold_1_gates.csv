@@ -1,0 +1,5 @@
+seed,outer_fold,endpoint,calibrator,gate,model
+20260815,1,TC,Independent,0.4922909105983909,Huber
+20260815,1,TC,TaskGraph,0.0,Huber
+20260815,1,TN,Independent,0.0,Huber
+20260815,1,TN,TaskGraph,0.581742350883212,Huber

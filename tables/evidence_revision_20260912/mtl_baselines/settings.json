@@ -1,0 +1,74 @@
+{
+  "seed": 20260809,
+  "torch": "2.13.0+cpu",
+  "features": [
+    "Additive_1",
+    "Additive_2",
+    "Additive_3",
+    "Additive_4",
+    "Application Rate (%DW)",
+    "Compost volume (m3)",
+    "Composting Method",
+    "Initial C/N (%)",
+    "Initial Moisture Content (%)",
+    "M1_is Enclosed",
+    "Material_2",
+    "Material_3",
+    "Material_Main",
+    "Period (d)",
+    "Turning times",
+    "V1_Ventilation Type",
+    "V2_Ventilation Interval (min)",
+    "V3_Ventilation Duration (min)",
+    "V4_Ventilation Day",
+    "V5_Ventilation rate (L/min/kg iniDW)"
+  ],
+  "grid": {
+    "Masked shared MLP": [
+      {
+        "epochs": 150,
+        "decay": 0.001
+      },
+      {
+        "epochs": 150,
+        "decay": 0.01
+      },
+      {
+        "epochs": 400,
+        "decay": 0.001
+      },
+      {
+        "epochs": 400,
+        "decay": 0.01
+      }
+    ],
+    "Masked low-rank linear MTL": [
+      {
+        "epochs": 400,
+        "decay": 0.001,
+        "rank": 2
+      },
+      {
+        "epochs": 400,
+        "decay": 0.01,
+        "rank": 2
+      },
+      {
+        "epochs": 400,
+        "decay": 0.001,
+        "rank": 4
+      },
+      {
+        "epochs": 400,
+        "decay": 0.01,
+        "rank": 4
+      }
+    ]
+  },
+  "inner_folds": 3,
+  "criterion": "mean of seven endpoint MSE values standardized by the corresponding inner-training SD",
+  "learning_rate": 0.003,
+  "optimizer": "Adam",
+  "task_weights": "equal",
+  "outer_seed": 20260809
+}

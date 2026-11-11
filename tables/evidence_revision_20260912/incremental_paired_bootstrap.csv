@@ -1,0 +1,13 @@
+endpoint,contrast,baseline,comparison,rmse_reduction,ci_low,ci_high,positive_fraction
+TC,Additional predictors in XGBoost,XGBoost-common,XGBoost-augmented matched seed,0.0,0.0,0.0,0.0
+TC,Model families at common view,XGBoost-common,Three-family common equal average,0.24192934033152724,-0.09080378846496458,0.585178604226618,0.9214
+TC,Additional views in equal ensembles,Three-family common equal average,Six-expert equal average,0.014428919969027731,-0.018108387038748928,0.04652999212597559,0.8102
+TC,Learned rather than equal weights,Six-expert equal average,Expert ensemble,-0.19539302131919634,-0.4260375233658136,0.020530219309950838,0.0414
+TC,Independent correction,Expert ensemble,Independent gated,0.0,0.0,0.0,0.0
+TC,Graph correction,Independent gated,CompostGATE,0.11837501019688368,-0.020652793869304187,0.2660281903417871,0.9532
+TN,Additional predictors in XGBoost,XGBoost-common,XGBoost-augmented matched seed,0.0015974440485688746,-0.2187440471660789,0.2288080578241437,0.512
+TN,Model families at common view,XGBoost-common,Three-family common equal average,0.6049434694501983,0.40873326462313286,0.8013563438118108,1.0
+TN,Additional views in equal ensembles,Three-family common equal average,Six-expert equal average,0.069599578684862,-0.009239251748872145,0.15275565665429297,0.9552
+TN,Learned rather than equal weights,Six-expert equal average,Expert ensemble,0.06457461835806733,-0.01638199930589956,0.1452029527981571,0.9408
+TN,Independent correction,Expert ensemble,Independent gated,0.10874896814594237,0.029485012459556748,0.18857579150458773,0.997
+TN,Graph correction,Independent gated,CompostGATE,-0.028171680560491907,-0.11783873292503068,0.05923151060539001,0.2798

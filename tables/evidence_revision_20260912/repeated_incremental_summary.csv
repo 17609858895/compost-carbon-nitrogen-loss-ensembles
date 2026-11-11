@@ -1,0 +1,13 @@
+endpoint,contrast,seeds,improvement_mean,improvement_sd,improved_seeds
+TC,Additional predictors in XGBoost,10,0.0,0.0,0
+TC,Model families at common view,10,0.24161565740572932,0.1415614139374037,10
+TC,Additional views in equal ensembles,10,0.007818598503271445,0.027469534200234555,7
+TC,Learned rather than equal weights,10,-0.13784057010959466,0.08616520341170605,1
+TC,Independent correction,10,-0.00047507094352106094,0.04122481880947932,3
+TC,Graph correction,10,0.037092671285001266,0.0742301435733966,6
+TN,Additional predictors in XGBoost,10,0.10018789619595551,0.0641967530119307,10
+TN,Model families at common view,10,0.5605530836360278,0.06359822798612905,10
+TN,Additional views in equal ensembles,10,0.11046432534853086,0.02934040735126773,10
+TN,Learned rather than equal weights,10,0.05398208111235388,0.04713253704435944,9
+TN,Independent correction,10,0.04891893303809223,0.03601925494508301,10
+TN,Graph correction,10,-0.0013695335665410368,0.05087957749554117,5

@@ -1,0 +1,71 @@
+{
+  "seed": 20260809,
+  "maximum_absolute_prediction_difference_vs_cache": 1.579787578975811e-06,
+  "expert_models_per_fold": 42,
+  "expert_trees_per_fold": 16800.0,
+  "expert_split_nodes_per_fold": {
+    "mean": 567541.2,
+    "min": 563854,
+    "max": 571315
+  },
+  "expert_leaves_per_fold": {
+    "mean": 584341.2,
+    "min": 580654,
+    "max": 588115
+  },
+  "expert_leaves_by_family": {
+    "ExtraTrees": 499624.2,
+    "LightGBM": 45761.8,
+    "XGBoost": 38955.2
+  },
+  "expert_leaves_by_endpoint": {
+    "CH4": 58628.2,
+    "CO2": 37976.4,
+    "GI": 90906.8,
+    "N2O": 74331.2,
+    "NH3": 111295.8,
+    "TC": 77631.8,
+    "TN": 133571.0
+  },
+  "combination": {
+    "outer_fold": 3.0,
+    "expert_weights": 42.0,
+    "free_expert_weights": 35.0,
+    "nonzero_expert_weights": 27.4,
+    "candidate_edges": 21.0,
+    "estimated_edges": 21.0,
+    "gates": 4.0,
+    "open_gates": 2.0
+  },
+  "residual_head_parameters_per_fold": {
+    "mean": 813.6,
+    "min": 28,
+    "max": 1602
+  },
+  "residual_heads": [
+    {
+      "head": "Independent",
+      "model": "Huber",
+      "n": 10,
+      "parameters": 2.0,
+      "nonzero": 2.0,
+      "inputs": 1.0
+    },
+    {
+      "head": "TaskGraph",
+      "model": "Huber",
+      "n": 5,
+      "parameters": 12.0,
+      "nonzero": 11.0,
+      "inputs": 11.0
+    },
+    {
+      "head": "TaskGraph",
+      "model": "XGB-shallow",
+      "n": 5,
+      "parameters": 797.6,
+      "nonzero": 797.6,
+      "inputs": 11.0
+    }
+  ]
+}

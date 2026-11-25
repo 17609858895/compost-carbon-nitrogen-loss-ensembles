@@ -31,7 +31,7 @@ record-to-study identifiers and no dictionary for the integer feedstock and addi
 ## Environment
 
 Python 3.12.3 with the packages in `requirements.txt` (numpy 1.26.4, pandas 2.2.2, scikit-learn 1.5.1, scipy 1.13.1,
-xgboost 3.2.0, lightgbm 4.6.0, matplotlib 3.9.2; PyTorch 2.13.0 on CPU for the two multitask controls).
+xgboost 3.2.0, lightgbm 4.6.0, matplotlib 3.9.2, seaborn 0.13.2, networkx 3.3; PyTorch 2.13.0 on CPU for the two multitask controls).
 
 ```bash
 pip install -r requirements.txt
@@ -62,6 +62,7 @@ repository are the outputs of these commands. The reference seed is 20260809 and
 | Locally normalized conformal intervals | `python scripts/revision_bt_20261025.py --mode conformal` | `tables/revision_bt_20261025/normalized_conformal/` |
 | Grouped permutation and leave-group-out importance | `python scripts/revision_bt_20261025.py --mode importance` | `tables/revision_bt_20261025/grouped_importance/` |
 | Paired ten-seed contrasts and all summaries | `python scripts/summarize_revision_bt_20261025.py` | `tables/revision_bt_20261025/revision_numbers.json` and summary tables |
+| Model size (fitted parameters per outer fold) | `python scripts/parameter_count_bt_20261125.py` | `tables/revision2_bt_20261125/` |
 
 The repeated analyses refit the pipeline for every seed and design and are computationally heavy;
 `summarize_revision_bt_20261025.py` only reads the stored predictions.
@@ -71,7 +72,7 @@ The repeated analyses refit the pipeline for every seed and design and are compu
 `python scripts/fig1_workflow_bt_20261025.py` draws the workflow figure, `python scripts/figures_evidence_revision_20260912.py`
 the result figures (prediction and controls, weights and gates, calibration, interpretation, elemental balance and repeated
 validation), `python scripts/figures_bt_revision_20261025.py` the paired-contrast and size-matched figures, and
-`python scripts/graphical_abstract_bt_20261025.py` the graphical abstract. Figures are written to `figures/`.
+`python scripts/graphical_abstract_bt_20261025.py` the graphical abstract. `python scripts/figures_bt_revision2_20261125.py` redraws the data-structure, weights-and-gates and interpretation figures with the final axis and predictor labels (it uses the plotting functions in `generate_figures_1_7.py`). Figures are written to `figures/`.
 
 ## Main results
 

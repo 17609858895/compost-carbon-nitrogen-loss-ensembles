@@ -75,7 +75,7 @@ def fig4():
     gg=np.array(gg);ax.imshow(gg,vmin=0,vmax=1,aspect='auto',cmap=LinearSegmentedColormap.from_list('gate',['white','#9AA6AD']))
     for i in range(4):
         for j in range(5):ax.text(j,i,f'{gg[i,j]:.3f}',ha='center',va='center',fontsize=9)
-    ax.set_xticks(range(5),range(1,6));ax.set_yticks(range(4),['TC self','TN self','TC graph','TN graph']);ax.set_xlabel('Outer fold');ax.set_title('Both sequential gates',pad=10);ax.tick_params(length=0)
+    ax.set_xticks(range(5),range(1,6));ax.set_yticks(range(4),['TC independent','TN independent','TC graph','TN graph']);ax.set_xlabel('Outer fold');ax.set_title('Residual gates',pad=10);ax.tick_params(length=0)
     for s in ax.spines.values():s.set_visible(False)
     ax=axes[1,1];base=fold[fold.model=='XGBoost-common'][['endpoint','outer_fold','rmse']].rename(columns={'rmse':'base'})
     f=fold.merge(base,on=['endpoint','outer_fold']);order=['XGBoost-common','Expert ensemble','Independent gated','CompostGATE']
